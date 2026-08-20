@@ -1,0 +1,29 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local secrets / runtime
+.env
+*.log
+bilinen_cihazlar.json
+
+# runtime captures (keep README shots)
+screenshots/*.tmp
+screenshots/QR_Capture_*.png
+screenshots/usage.gif
+screenshots/*.gif
